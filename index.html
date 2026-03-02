@@ -1,38 +1,147 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="/Portfolio/">
-
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="portfolio">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
+  <meta name="description" content="Haider Ali Portfolio">
   <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Haider Ali Portfolio</title>
 
-  <title>portfolio</title>
-  <link rel="manifest" href="manifest.json">
+  <style>
+    :root {
+      --terminal-green: #39ff14;
+      --terminal-bg: #0d1117;
+      --silver-accent: #c0c0c0;
+    }
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      background-color: var(--terminal-bg);
+      overflow: hidden;
+      font-family: 'Courier New', Courier, monospace;
+    }
+
+    #html-loader {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 40px;
+      z-index: 9999;
+      background: linear-gradient(180deg, #1a1a1a 0%, #0d1117 100%);
+    }
+
+    /* Scanline Effect */
+    #html-loader::before {
+      content: " ";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+                  linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+      background-size: 100% 4px, 3px 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    .terminal-output {
+      color: var(--terminal-green);
+      text-shadow: 0 0 5px rgba(57, 255, 20, 0.5);
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .line {
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .status-ok { color: var(--silver-accent); font-weight: bold; }
+
+    .cursor {
+      display: inline-block;
+      width: 10px;
+      height: 18px;
+      background-color: var(--terminal-green);
+      animation: blink 0.8s infinite;
+      vertical-align: middle;
+      margin-left: 5px;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    /* Smooth Fade Out */
+    .fade-out {
+      opacity: 0;
+      transition: opacity 0.8s ease-out;
+      pointer-events: none;
+    }
+  </style>
 </head>
 <body>
-  <script src="flutter_bootstrap.js" async></script>
+
+<div id="html-loader">
+  <div class="terminal-output" id="log-container">
+  </div>
+  <span class="cursor" id="main-cursor"></span>
+</div>
+
+<script src="flutter_bootstrap.js" async></script>
+
+<script>
+  const container = document.getElementById('log-container');
+  const cursor = document.getElementById('main-cursor');
+
+  const bootSequence = [
+    { text: "> INITIALIZING HAIDER_OS v2.0.26...", delay: 100 },
+    { text: "> LOADING MY PROFILE ASSETS...", delay: 200 },
+    { text: "> NAME: HAIDER ALI", delay: 100 },
+    { text: "> ROLE: CROSS-PLATFORM DEVELOPER", delay: 200 },
+    { text: "> PLATFORMS FOR I DEVELOP: [Android, iOS, Web, Wearables]", delay: 100 },
+    { text: "> STATUS: SYSTEM OPTIMIZED", delay: 200, isStatus: true },
+    { text: "> ------------------------------------------", delay: 100 },
+
+    { text: "> SEEMS YOUR INTERNET IS SLOW...", delay: 800 }
+  ];
+
+  async function typeWriter(text, element) {
+    for (let i = 0; i < text.length; i++) {
+      element.innerHTML += text.charAt(i);
+      await new Promise(r => setTimeout(r, 30)); // Faster, smoother typing
+    }
+  }
+
+  async function startBoot() {
+    for (const step of bootSequence) {
+      const lineDiv = document.createElement('div');
+      lineDiv.className = 'line';
+      container.appendChild(lineDiv);
+
+      // Move cursor to current line
+      lineDiv.appendChild(cursor);
+
+      await typeWriter(step.text, lineDiv);
+
+      if (step.isStatus) {
+        lineDiv.innerHTML += ' <span class="status-ok">[ OK ]</span>';
+      }
+
+      await new Promise(r => setTimeout(r, step.delay));
+    }
+  }
+
+  startBoot();
+
+  // Listen for Flutter's first frame
+  window.addEventListener('flutter-first-frame', function() {
+    const loader = document.getElementById('html-loader');
+    loader.classList.add('fade-out');
+    setTimeout(() => loader.remove(), 800);
+  });
+</script>
+
 </body>
 </html>
