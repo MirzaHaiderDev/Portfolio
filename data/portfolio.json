@@ -1,0 +1,324 @@
+{
+  "name": "Mirza Haider Ali",
+  "initials": "MH",
+  "availability": "Open to new opportunities",
+  "roles": [
+    "Flutter apps",
+    "Android native apps",
+    "IoT & BLE experiences",
+    "AI-powered products"
+  ],
+  "title": "Flutter & Android Developer",
+  "location": "Lahore, Pakistan",
+  "email": "ali394895@gmail.com",
+  "phone": "+92 317 7506776",
+  "whatsapp": "923177506776",
+  "cv": "Mirza_Haider_Ali_CV.pdf",
+  "photo": "hero.webp",
+  "chips": [
+    "Flutter · Dart",
+    "Kotlin · Java",
+    "Next.js",
+    "IoT Solutions",
+    "AI Solutions"
+  ],
+  "tagline": "I build fast, secure, good-looking mobile apps for Android, iOS, web and desktop, from clean architecture to Play Store and App Store release.",
+  "about": [
+    "I’m a Flutter and Android developer with 5+ years of experience shipping cross-platform and native apps. I work comfortably across Dart, Flutter, Kotlin and Java, with Firebase, REST APIs and real-time data behind the interface.",
+    "I care about clean architecture (MVVM, BLoC, Clean, Repository), performance and pixel-accurate UI. I work well in agile teams alongside product, backend and design, and I’ve debugged and shipped apps that real users rely on every day.",
+    "Lately I’ve been building AI features into healthcare apps: OpenAI-powered guidance, weekly reports and food-photo nutrition analysis."
+  ],
+  "stats": [
+    {
+      "value": 5,
+      "suffix": "+",
+      "label": "Years of experience"
+    },
+    {
+      "value": 30,
+      "suffix": "+",
+      "label": "Projects delivered"
+    },
+    {
+      "value": 20,
+      "suffix": "+",
+      "label": "Apps live on the stores"
+    },
+    {
+      "value": 6,
+      "suffix": "",
+      "label": "Platforms: Android, iOS, Web, Windows, macOS, Wear OS"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages & frameworks",
+      "items": [
+        "Dart",
+        "Flutter",
+        "Kotlin",
+        "Java",
+        "Jetpack Compose",
+        "Android SDK",
+        "Next.js",
+        "JSON"
+      ]
+    },
+    {
+      "group": "Architecture & state",
+      "items": [
+        "MVVM",
+        "Clean Architecture",
+        "Repository pattern",
+        "BLoC",
+        "Provider",
+        "Riverpod",
+        "GetX",
+        "Dependency Injection"
+      ]
+    },
+    {
+      "group": "Backend & data",
+      "items": [
+        "Firebase",
+        "Auth",
+        "Firestore",
+        "FCM",
+        "REST APIs",
+        "OAuth / JWT",
+        "Sockets / RTSP",
+        "dio / http / OkHttp",
+        "SQLite",
+        "Hive",
+        "Room"
+      ]
+    },
+    {
+      "group": "IoT, AI & media",
+      "items": [
+        "IoT / BLE",
+        "ESP32",
+        "Real-time device control",
+        "OpenAI APIs",
+        "AI assistants",
+        "Live streaming",
+        "Payment gateways",
+        "Push notifications",
+        "Mobile security techniques"
+      ]
+    },
+    {
+      "group": "Workflow",
+      "items": [
+        "Git",
+        "Bitbucket",
+        "SourceTree",
+        "CI/CD",
+        "Postman",
+        "Agile / Scrum",
+        "Code reviews",
+        "Play Store & App Store release"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Mobile Application Developer (Android Native & Flutter)",
+      "company": "O2Soft",
+      "period": "Jan 2022 – Present",
+      "place": "Lahore",
+      "points": [
+        "Built and maintained cross-platform apps with Flutter and Dart, following clean architecture patterns such as MVVM.",
+        "Worked extensively with REST APIs, Firebase (Auth, Firestore, Storage, Messaging) and local databases like Hive and SQLite.",
+        "Implemented responsive UI/UX with custom widgets, animations and modern design principles."
+      ]
+    },
+    {
+      "role": "Flutter Developer",
+      "company": "The ValueCare Group UK",
+      "period": "Jul 2025 – Dec 2025",
+      "place": "Remote",
+      "points": [
+        "Optimised app performance, memory usage and battery consumption across Android and iOS.",
+        "Debugged and resolved production issues to keep apps stable under real-world usage.",
+        "Researched AI for healthcare, built the app flows, and integrated AI assistants that return structured patient data."
+      ]
+    },
+    {
+      "role": "Android Developer",
+      "company": "SoftCircles",
+      "period": "Feb 2021 – Dec 2022",
+      "place": "Lahore",
+      "points": [
+        "Maintained and updated existing apps and created new ones, which sharpened my independent debugging skills.",
+        "Worked in a Git-based team with pull requests and branching, and supported Play Store and App Store releases.",
+        "Hands-on with Firebase, design patterns, push notifications, SQL, Jetpack Compose, JSON and RESTful APIs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Mica Health Care AI",
+      "cat": "flutter",
+      "platform": "Flutter · Android & iOS",
+      "desc": "A healthcare recommendation system built on OpenAI APIs that gives personalised guidance and generates weekly patient reports. Cam Chat lets users share a food photo and instantly see calories, protein, vitamins and more.",
+      "tags": [
+        "OpenAI",
+        "Firebase",
+        "AI"
+      ]
+    },
+    {
+      "name": "Combat Eye",
+      "cat": "web",
+      "platform": "Flutter · Windows & macOS",
+      "desc": "Desktop app for managing and watching live streams from body cams, with live location tracking.",
+      "tags": [
+        "RTSP",
+        "Live stream",
+        "Desktop"
+      ]
+    },
+    {
+      "name": "KeyFlow",
+      "cat": "web",
+      "platform": "Flutter · Web app",
+      "desc": "Hotel web app that generates digital keys, manages access for each key and assigns keys to users.",
+      "tags": [
+        "Flutter Web",
+        "Access control"
+      ]
+    },
+    {
+      "name": "Riyadh Air Monitor",
+      "cat": "flutter",
+      "platform": "Flutter · Android",
+      "desc": "Tracks the levels of different elements in the air and raises alarms and notifications when readings change.",
+      "tags": [
+        "Monitoring",
+        "Notifications"
+      ]
+    },
+    {
+      "name": "Spendifyr",
+      "cat": "flutter",
+      "platform": "Flutter · Android & iOS",
+      "desc": "Personal expense manager where you can share your ledger sheet with someone else.",
+      "tags": [
+        "Finance",
+        "Sharing"
+      ]
+    },
+    {
+      "name": "HUZ Smart Home Control",
+      "cat": "flutter",
+      "platform": "Flutter · IoT",
+      "desc": "Controls ESP32-driven switches in real time through Cloud Firestore, with push notifications when state changes.",
+      "tags": [
+        "ESP32",
+        "Firestore",
+        "IoT"
+      ]
+    },
+    {
+      "name": "Add WaterMark",
+      "cat": "flutter",
+      "platform": "Flutter · Android & iOS",
+      "desc": "Photo and video editor with filters, cut, crop and draw. Its main feature is applying watermarks to photos and videos.",
+      "tags": [
+        "Media editing",
+        "Video"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.o2s.watermark"
+    },
+    {
+      "name": "SmartTour",
+      "cat": "flutter",
+      "platform": "Flutter",
+      "desc": "City guide with malls, mosques, parks, hospitals and public toilets, each with location, description and history. One tap sends coordinates to Uber or Google Maps.",
+      "tags": [
+        "Maps",
+        "Deep links"
+      ]
+    },
+    {
+      "name": "Watch Horse TV",
+      "cat": "android",
+      "platform": "Android native",
+      "desc": "Streaming app for horse training videos, tournaments and racing.",
+      "tags": [
+        "Streaming",
+        "Kotlin"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=com.watchhorsetv.www&pcampaignid=web_share"
+    },
+    {
+      "name": "Access Solutions",
+      "cat": "android",
+      "platform": "Android native",
+      "desc": "Recommends the right heavy machinery for a job and lets users book the machine in the app.",
+      "tags": [
+        "Booking",
+        "Kotlin"
+      ],
+      "link": "https://play.google.com/store/apps/details?id=nz.co.accesssolutions&pcampaignid=web_share"
+    },
+    {
+      "name": "Dojo Pocket Fetch",
+      "cat": "android",
+      "platform": "Android native · POS",
+      "desc": "Table-top ordering device for a UK restaurant. Guests order from the table, split the bill between people and pay by tap.",
+      "tags": [
+        "POS",
+        "Payments",
+        "Tap to pay"
+      ]
+    },
+    {
+      "name": "M.I.C.A Wear",
+      "cat": "android",
+      "platform": "Android · Wear OS",
+      "desc": "Companion for the M.I.C.A Health Care platform with a voice assistant and Emergency SOS on Wear OS.",
+      "tags": [
+        "Wear OS",
+        "Voice",
+        "SOS"
+      ]
+    },
+    {
+      "name": "Packet Capture",
+      "cat": "android",
+      "platform": "Android native",
+      "desc": "Creates an on-device VPN, injects a generated SSL certificate into HTTPS requests and decrypts the responses passing through it.",
+      "tags": [
+        "VPN",
+        "SSL",
+        "Networking"
+      ]
+    }
+  ],
+  "education": {
+    "degree": "BS Software Engineering",
+    "school": "COMSATS University Islamabad",
+    "period": "Feb 2018 – 2021",
+    "points": [
+      "Final year project: a mobile application.",
+      "Semester projects across Python, C# and C++.",
+      "Core courses: OOP, Data Structures, Operating Systems, Networking, Algorithms, SDLC, Android SDK, Java, Kotlin."
+    ]
+  },
+  "skillHighlights": [
+    "Flutter",
+    "Dart",
+    "Kotlin",
+    "Java",
+    "Next.js",
+    "Firebase",
+    "REST APIs",
+    "MVVM",
+    "BLoC",
+    "IoT / BLE",
+    "OpenAI APIs",
+    "Play Store & App Store release"
+  ]
+}
